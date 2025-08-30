@@ -500,6 +500,8 @@ def main():
 
     Long_Msg = "SEG1 This is part one of a SMPP/GSM long message. It introduces the topic and prepares the receiver for the continuation in the next segment 11111111111.SEG2 This is part two of the GSM long message. It adds more detail and ensures the message flows clearly from the first to the final part 22222222222222.SEG3 This is the final part of the GSM long message. It wraps up the content and completes the transmission with a clear ending."
 
+    Long_Msg_10_segments = "SEG1 This is segment 1 of the GSM/SMPP long message. It continues the structured transmission, ensuring clarity and coherence throughout. Segment 1 proviSEG2 This is segment 2 of the GSM/SMPP long message. It continues the structured transmission, ensuring clarity and coherence throughout. Segment 2 proviSEG3 This is segment 3 of the GSM/SMPP long message. It continues the structured transmission, ensuring clarity and coherence throughout. Segment 3 proviSEG4 This is segment 4 of the GSM/SMPP long message. It continues the structured transmission, ensuring clarity and coherence throughout. Segment 4 proviSEG5 This is segment 5 of the GSM/SMPP long message. It continues the structured transmission, ensuring clarity and coherence throughout. Segment 5 proviSEG6 This is segment 6 of the GSM/SMPP long message. It continues the structured transmission, ensuring clarity and coherence throughout. Segment 6 proviSEG7 This is segment 7 of the GSM/SMPP long message. It continues the structured transmission, ensuring clarity and coherence throughout. Segment 7 proviSEG8 This is segment 8 of the GSM/SMPP long message. It continues the structured transmission, ensuring clarity and coherence throughout. Segment 8 proviSEG9 This is segment 9 of the GSM/SMPP long message. It continues the structured transmission, ensuring clarity and coherence throughout. Segment 9 proviSEG10 This is segment 10 of the GSM/SMPP long message. It continues the structured transmission, ensuring clarity and coherence throughout.Segment 10END"
+
     CONFIG = {
         "smsc_host": "127.0.0.1",
         "smsc_port": 9000,
@@ -509,7 +511,7 @@ def main():
         "source_addr": "817083615020",
         "dest_addr": "817083615021",
         # Real long message for testing automatic segmentation
-        "short_message": Long_Msg,
+        "short_message": Long_Msg_10_segments,
         "data_coding": 0,  # 0=GSM7/ASCII-ish, 3=Latin-1, 8=UCS-2
         "enquire_interval": 30,  # seconds
     }
